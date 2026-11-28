@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+numpy
+onnxruntime
+qai-hub
+qai-hub-models
+requests
