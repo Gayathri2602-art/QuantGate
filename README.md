@@ -18,8 +18,6 @@ QuantGate/
 ├── gateway/
 │   ├── app.py                      # FastAPI multi-tier inference gateway
 │   └── load_test.py                # 100-request benchmark & SQLite telemetry
-├── docs/
-│   └── quantgate_project_guide.pdf # Full architecture & interview guide
 ├── screenshots/
 │   ├── qai_hub_jobs.png            # Qualcomm AI Hub compile/profile jobs
 │   ├── cpp_benchmark.png           # C++ FP32 vs W8A8 INT8 latency output
