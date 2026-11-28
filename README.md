@@ -104,6 +104,3 @@ python load_test.py
 ```
 
 ---
-
-## Documentation
-For a complete deep dive into the architecture, error-resolution log, and system design trade-offs, see [`docs/quantgate_project_guide.pdf`](docs/quantgate_project_guide.pdf).
